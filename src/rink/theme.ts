@@ -1,0 +1,15 @@
+export const ICE_THEME = {
+  iceTop: '#f7fbff',
+  iceMid: '#e9f4fe',
+  iceBottom: '#c7dbef',
+  blueLine: '#2a63b4',
+  redLine: '#c22a44',
+  redMark: 'rgba(196,40,64,0.78)',
+  crease: 'rgba(178,214,244,0.75)',
+  scuff: 'rgba(110,150,190,0.06)',
+  boards: '#f3f9ff',
+  boardEdge: 'rgba(196,228,255,0.22)',
+  net: 'rgba(255,255,255,0.42)',
+  netMesh: 'rgba(110,145,180,0.35)',
+  netPost: '#d3243f',
+} as const;
